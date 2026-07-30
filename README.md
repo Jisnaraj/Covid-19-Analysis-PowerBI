@@ -39,7 +39,7 @@ dashboard's measures are filtered accordingly.
 - KPI cards: total cases, new cases, new deaths
 
 ## Files
-- `Covid-19_Analysis_PROJECT2.pbix` - the Power BI report file
-- `dashboard_screenshot.png` - static preview of the dashboard
+- `Covid-19_Analysis.pbix` - the Power BI report file
+- `Dashboard_covid19_screenshot.png` - static preview of the dashboard
 - Raw data: not included in this repo (16MB+); see the source link above to
   download the same file used here
